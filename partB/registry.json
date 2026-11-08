@@ -1,0 +1,12 @@
+[
+  {
+    "version": "1",
+    "alias": "prod",
+    "bundle": "v1"
+  },
+  {
+    "version": "2",
+    "alias": "candidate",
+    "bundle": "v2"
+  }
+]

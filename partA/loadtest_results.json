@@ -1,0 +1,207 @@
+{
+  "method": "Closed-loop supplied load_test.py, 4 seconds per level; mean and wall time instrumented.",
+  "duration_seconds": 4,
+  "slo_p95_ms": 80,
+  "model": "v1",
+  "thread_limits": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1
+  },
+  "baseline_workers_1": [
+    {
+      "mean_ms": 1.995,
+      "wall_s": 4.0014,
+      "achieved_rps": 499.82,
+      "concurrency": 1,
+      "requests": 2000,
+      "rps": 500.0,
+      "p50_ms": 1.9,
+      "p95_ms": 2.3,
+      "p99_ms": 2.8,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2000
+      }
+    },
+    {
+      "mean_ms": 3.291,
+      "wall_s": 4.0035,
+      "achieved_rps": 606.46,
+      "concurrency": 2,
+      "requests": 2428,
+      "rps": 607.0,
+      "p50_ms": 3.2,
+      "p95_ms": 4.2,
+      "p99_ms": 5.5,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2428
+      }
+    },
+    {
+      "mean_ms": 7.284,
+      "wall_s": 4.0082,
+      "achieved_rps": 548.12,
+      "concurrency": 4,
+      "requests": 2197,
+      "rps": 549.2,
+      "p50_ms": 6.9,
+      "p95_ms": 11.0,
+      "p99_ms": 14.2,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2197
+      }
+    },
+    {
+      "mean_ms": 14.372,
+      "wall_s": 4.0126,
+      "achieved_rps": 555.25,
+      "concurrency": 8,
+      "requests": 2228,
+      "rps": 557.0,
+      "p50_ms": 13.6,
+      "p95_ms": 22.1,
+      "p99_ms": 27.7,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2228
+      }
+    },
+    {
+      "mean_ms": 28.986,
+      "wall_s": 4.0171,
+      "achieved_rps": 549.65,
+      "concurrency": 16,
+      "requests": 2208,
+      "rps": 552.0,
+      "p50_ms": 26.7,
+      "p95_ms": 43.1,
+      "p99_ms": 98.0,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 2208
+      }
+    }
+  ],
+  "batch_1": {
+    "mean_ms": 1.983,
+    "wall_s": 4.0016,
+    "achieved_rps": 502.55,
+    "concurrency": 1,
+    "requests": 2011,
+    "rps": 502.8,
+    "p50_ms": 1.9,
+    "p95_ms": 2.3,
+    "p99_ms": 3.1,
+    "errors": 0,
+    "replicas": 1,
+    "versions": {
+      "v1": 2011
+    }
+  },
+  "batch_100": {
+    "mean_ms": 2.794,
+    "wall_s": 4.0009,
+    "achieved_rps": 356.92,
+    "concurrency": 1,
+    "requests": 1428,
+    "rps": 357.0,
+    "p50_ms": 2.7,
+    "p95_ms": 3.2,
+    "p99_ms": 4.2,
+    "errors": 0,
+    "replicas": 1,
+    "versions": {
+      "v1": 1428
+    }
+  },
+  "improved_workers_2": [
+    {
+      "mean_ms": 2.113,
+      "wall_s": 4.002,
+      "achieved_rps": 471.77,
+      "concurrency": 1,
+      "requests": 1888,
+      "rps": 472.0,
+      "p50_ms": 2.0,
+      "p95_ms": 2.4,
+      "p99_ms": 3.1,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 1888
+      }
+    },
+    {
+      "mean_ms": 2.514,
+      "wall_s": 4.0029,
+      "achieved_rps": 793.18,
+      "concurrency": 2,
+      "requests": 3175,
+      "rps": 793.8,
+      "p50_ms": 2.3,
+      "p95_ms": 3.6,
+      "p99_ms": 5.0,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 3175
+      }
+    },
+    {
+      "mean_ms": 5.054,
+      "wall_s": 4.006,
+      "achieved_rps": 789.56,
+      "concurrency": 4,
+      "requests": 3163,
+      "rps": 790.8,
+      "p50_ms": 4.7,
+      "p95_ms": 9.1,
+      "p99_ms": 12.1,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 3163
+      }
+    },
+    {
+      "mean_ms": 9.634,
+      "wall_s": 4.0145,
+      "achieved_rps": 827.74,
+      "concurrency": 8,
+      "requests": 3323,
+      "rps": 830.8,
+      "p50_ms": 8.9,
+      "p95_ms": 17.4,
+      "p99_ms": 23.5,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 3323
+      }
+    },
+    {
+      "mean_ms": 19.414,
+      "wall_s": 4.0128,
+      "achieved_rps": 820.12,
+      "concurrency": 16,
+      "requests": 3291,
+      "rps": 822.8,
+      "p50_ms": 17.7,
+      "p95_ms": 33.8,
+      "p99_ms": 43.2,
+      "errors": 0,
+      "replicas": 1,
+      "versions": {
+        "v1": 3291
+      }
+    }
+  ]
+}

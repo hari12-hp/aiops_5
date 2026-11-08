@@ -1,0 +1,8 @@
+{"check": "candidate_share", "customers": 1000, "weight": 0.2, "actual_share": 0.213, "pass": true}
+{"check": "repeat_stickiness", "customers": 200, "pass": true}
+{"check": "identical_redeploy", "customers": 200, "new_processes": true, "pass": true}
+{"check": "monotonic_expansion", "weight": 0.5, "old_candidate_customers": 213, "new_candidate_customers": 509, "moved_back_to_prod": 0, "pass": true}
+{"check": "header_override", "forced_requests": 50, "normal_arm_restored": 50, "pass": true}
+Ray resources: {"node:172.26.91.247": 1.0, "object_store_memory": 2445966950.0, "node:__internal_head__": 1.0, "memory": 5707256218.0, "CPU": 2.0}
+Configured CPU reservation at max replicas: 2*.25 + 3*.25 + .1 = 1.35 <= 2
+ALL FIVE CHECKS PASSED

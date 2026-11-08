@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu_model": "AMD EPYC 9V74",
+  "visible_logical_cpus": 3,
+  "cpu_affinity": [
+    0,
+    1,
+    2
+  ],
+  "cpu_quota": "200000 100000",
+  "memory_limit_bytes": 8589934592,
+  "hardware": "Managed remote Linux CPU container; no GPU used"
+}

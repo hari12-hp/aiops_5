@@ -1,0 +1,48 @@
+{
+  "default": {
+    "prod": {
+      "mae": 11.9553,
+      "mae_rush": 19.679859894921194,
+      "mae_rain": 11.622736418511066,
+      "p95_ms": 1.9358755500036293
+    },
+    "candidate": {
+      "mae": 6.104850000000001,
+      "mae_rush": 8.579509632224168,
+      "mae_rain": 6.285311871227364,
+      "p95_ms": 1.7211442000530042
+    },
+    "thresholds": {},
+    "criteria": {
+      "overall_mae": true,
+      "p95_latency": true,
+      "rush_slice": true,
+      "rain_slice": true
+    },
+    "promote": true
+  },
+  "strict_60_percent": {
+    "prod": {
+      "mae": 11.9553,
+      "mae_rush": 19.679859894921194,
+      "mae_rain": 11.622736418511066,
+      "p95_ms": 1.8328081999754884
+    },
+    "candidate": {
+      "mae": 6.104850000000001,
+      "mae_rush": 8.579509632224168,
+      "mae_rain": 6.285311871227364,
+      "p95_ms": 1.7493011999476946
+    },
+    "thresholds": {
+      "min_rel_gain": 0.6
+    },
+    "criteria": {
+      "overall_mae": false,
+      "p95_latency": true,
+      "rush_slice": true,
+      "rain_slice": true
+    },
+    "promote": false
+  }
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "args": [
+      "--expect-version",
+      "v2"
+    ],
+    "exit_code": 1,
+    "output": {
+      "checks": [
+        {
+          "check": "health",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "prediction_shape_and_finiteness",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "expected_version",
+          "pass": false,
+          "detail": "v1"
+        },
+        {
+          "check": "request_id",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "longer_distance_does_not_shorten_eta",
+          "pass": true,
+          "detail": {
+            "base": 31.1,
+            "longer": 180.7
+          }
+        },
+        {
+          "check": "heavier_traffic_does_not_shorten_eta",
+          "pass": true,
+          "detail": {
+            "base": 31.1,
+            "traffic": 61.0
+          }
+        },
+        {
+          "check": "eta_is_positive_and_plausible",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "invalid_input_422",
+          "pass": true,
+          "detail": 422
+        },
+        {
+          "check": "single_version_during_probe",
+          "pass": false,
+          "detail": [
+            "v1"
+          ]
+        },
+        {
+          "check": "p95_latency",
+          "pass": true,
+          "detail": {
+            "p95_ms": 2.3339629999554745,
+            "limit_ms": 80
+          }
+        }
+      ],
+      "success": false
+    }
+  },
+  {
+    "args": [
+      "--expect-version",
+      "v1",
+      "--max-p95-ms",
+      ".0001"
+    ],
+    "exit_code": 1,
+    "output": {
+      "checks": [
+        {
+          "check": "health",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "prediction_shape_and_finiteness",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "expected_version",
+          "pass": true,
+          "detail": "v1"
+        },
+        {
+          "check": "request_id",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "longer_distance_does_not_shorten_eta",
+          "pass": true,
+          "detail": {
+            "base": 31.1,
+            "longer": 180.7
+          }
+        },
+        {
+          "check": "heavier_traffic_does_not_shorten_eta",
+          "pass": true,
+          "detail": {
+            "base": 31.1,
+            "traffic": 61.0
+          }
+        },
+        {
+          "check": "eta_is_positive_and_plausible",
+          "pass": true,
+          "detail": null
+        },
+        {
+          "check": "invalid_input_422",
+          "pass": true,
+          "detail": 422
+        },
+        {
+          "check": "single_version_during_probe",
+          "pass": true,
+          "detail": [
+            "v1"
+          ]
+        },
+        {
+          "check": "p95_latency",
+          "pass": false,
+          "detail": {
+            "p95_ms": 2.353140999957759,
+            "limit_ms": 0.0001
+          }
+        }
+      ],
+      "success": false
+    }
+  }
+]
